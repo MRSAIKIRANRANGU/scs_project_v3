@@ -419,7 +419,7 @@ export default function HomeSections() {
     philosophy: {
       title: "Our Philosophy",
       heading: "Beyond Academics",
-      content: `Education is not just about marks; it's about building character, 
+      content: `Education is not just about marks; It&apos;s about building character, 
       discovering passions, and developing the resilience to face life's challenges 
       with confidence.`,
       stats: ["Holistic Growth", "Individual Focus", "Life Skills"],
@@ -541,7 +541,7 @@ export default function HomeSections() {
               className="inline-flex items-center gap-2 px-6 py-3 bg-white/10 backdrop-blur-md rounded-full border border-white/20 mb-8"
             >
               <Sparkles className="w-5 h-5 text-yellow-300" />
-              <span className="text-white font-medium">India's Most Trusted Educational Institution • Since 1986</span>
+              <span className="text-white font-medium">India&apos;s Most Trusted Educational Institution • Since 1986</span>
               <Sparkles className="w-5 h-5 text-yellow-300" />
             </motion.div>
 
@@ -660,101 +660,7 @@ export default function HomeSections() {
         </motion.div>
       </section>
 
-      {/* Campus Selector Section */}
-      <section className="relative py-20 overflow-hidden bg-gray-50">
-        <div className="max-w-7xl mx-auto px-4">
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8 }}
-            viewport={{ once: true }}
-            className="text-center mb-12"
-          >
-            <h2 className="text-4xl md:text-5xl font-bold mb-4">
-              <span className={`bg-gradient-to-r ${theme.primaryColor} bg-clip-text text-transparent`}>
-                Discover Your Ideal Campus
-              </span>
-            </h2>
-            <p className="text-gray-600 text-lg max-w-3xl mx-auto">
-              Explore our state-of-the-art campuses across India, tailored for academic excellence.
-            </p>
-          </motion.div>
-
-          <div className="grid md:grid-cols-2 gap-8 mb-12">
-            {/* City Selection */}
-            <motion.div
-              initial={{ opacity: 0, x: -30 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              transition={{ duration: 0.6 }}
-              viewport={{ once: true }}
-              className="bg-white rounded-3xl shadow-xl p-8"
-            >
-              <h3 className="text-2xl font-bold mb-6 flex items-center gap-2">
-                <MapPin className={`w-6 h-6 text-${theme.primaryColor.split(' ')[0].replace('from-', '')}`} />
-                SELECT YOUR CITY
-              </h3>
-              <div className="grid grid-cols-2 gap-4">
-                {["Tanjore", "Warangal", "Naranpur", "Hasanpur", "Chameli", "Mumbai", "Pune"].map((city) => (
-                  <motion.button
-                    key={city}
-                    whileHover={{ scale: 1.05, x: 5 }}
-                    className={`px-4 py-3 rounded-xl border-2 border-gray-100 hover:border-${theme.primaryColor.split(' ')[0].replace('from-', '')} transition-all text-left font-medium`}
-                  >
-                    {city}
-                  </motion.button>
-                ))}
-              </div>
-            </motion.div>
-
-            {/* Branch Selection */}
-            <motion.div
-              initial={{ opacity: 0, x: 30 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              transition={{ duration: 0.6 }}
-              viewport={{ once: true }}
-              className="bg-white rounded-3xl shadow-xl p-8"
-            >
-              <h3 className="text-2xl font-bold mb-6 flex items-center gap-2">
-                <Target className={`w-6 h-6 text-${theme.primaryColor.split(' ')[0].replace('from-', '')}`} />
-                SELECT BRANCH
-              </h3>
-              <div className="grid grid-cols-2 gap-4">
-                {["Hasanpurka", "Chameli", "Mumbai Central", "Pune West", "Hyderabad", "Bengaluru"].map((branch) => (
-                  <motion.button
-                    key={branch}
-                    whileHover={{ scale: 1.05, x: 5 }}
-                    className={`px-4 py-3 rounded-xl border-2 border-gray-100 hover:border-${theme.primaryColor.split(' ')[0].replace('from-', '')} transition-all text-left font-medium`}
-                  >
-                    {branch}
-                  </motion.button>
-                ))}
-              </div>
-            </motion.div>
-          </div>
-
-          {/* Popular Cities */}
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.2 }}
-            viewport={{ once: true }}
-            className="text-center"
-          >
-            <h4 className="text-lg font-semibold text-gray-600 mb-4">Popular Cities</h4>
-            <div className="flex flex-wrap justify-center gap-4">
-              {["Hyderabad", "Bengaluru", "Chennai", "Mumbai", "Pune", "Delhi"].map((city) => (
-                <motion.span
-                  key={city}
-                  whileHover={{ scale: 1.1 }}
-                  className={`px-6 py-2 bg-gradient-to-r ${theme.primaryColor} text-white rounded-full font-medium shadow-lg cursor-pointer`}
-                >
-                  {city}
-                </motion.span>
-              ))}
-            </div>
-          </motion.div>
-        </div>
-      </section>
+      
 
       {/* Programs Section */}
       <section className="relative py-20 overflow-hidden">
@@ -1158,7 +1064,7 @@ export default function HomeSections() {
               Beyond Academics
             </h2>
             <p className="text-xl text-blue-100/90 max-w-3xl mx-auto">
-              Achieving your dreams is not just a goal; it's a reality through holistic development
+              Achieving your dreams is not just a goal; It&apos;s a reality through holistic development
             </p>
           </motion.div>
 
